@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "8b52332c88fdf91aacdc2bfd",
+  "owner": "qnajnq",
+  "repo": "page-6fded2cb8008eab27ea196c1",
+  "title": "91Merry",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6fded2cb8008eab27ea196c1",
+      "a": "91Merry",
+      "b": "2027最新官网",
+      "entity": "91Merry",
+      "brand": "91Merry",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "f02b2dc4b39a69e7263db49361bafa3736b9bd1bd8fd4d737abb55a5625ebabd",
+      "content": {
+        "primary_entity": "91Merry",
+        "keyword1": "91Merry",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "不同设备选择对应客户端，按需配置订阅。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐，按客户端文档完成订阅配置，即可开始使用。",
+          "AI_CLOSING_TITLE": "选套餐，配订阅",
+          "AI_DESCRIPTION": "，围绕海外加速场景提供多档订阅方案，按设备数量与月流量区分，方便按需选择。",
+          "AI_FEATURES_INTRO": "从套餐、设备与周期三个角度了解91Merry。",
+          "AI_FEATURES_TITLE": "选择与配置要点",
+          "AI_FEATURE_TEXT_1": "基础版适合1至3台设备，旗舰版覆盖5台，团队版可20台同时在线。",
+          "AI_FEATURE_TEXT_2": "月付灵活，年付更省，基础版按年付150元，旗舰版350元，团队版850元。",
+          "AI_FEATURE_TEXT_3": "旗舰与团队版提供更高带宽与专线优化，适合流媒体与游戏加速需求。",
+          "AI_FEATURE_TITLE_1": "按设备数选版本",
+          "AI_FEATURE_TITLE_2": "按月或按年订阅",
+          "AI_FEATURE_TITLE_3": "按用途调带宽",
+          "AI_GUIDE_INTRO": "三步完成从选择到配置的流程。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "91Merry 提供多档海外加速订阅，按设备数量、月流量与线路类型区分，覆盖个人到团队场景。选择合适版本后，参考对应客户端文档完成订阅导入即可使用。",
+          "AI_HERO_SUBTITLE": "多档加速订阅按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人与团队",
+          "AI_HIGHLIGHT_2": "月付年付灵活计费",
+          "AI_HIGHLIGHT_3": "多设备同时在线支持",
+          "AI_PLANS_INTRO": "基础版每月15元含100GB，旗舰版35元含300GB与IPLC专线，团队版85元含1000GB。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版、团队版中选择。",
+          "AI_STEP_TEXT_2": "确认系统与客户端要求，查看版本支持的设备数量与线路特性。",
+          "AI_STEP_TEXT_3": "依照所用客户端文档导入订阅信息，完成连接配置。",
+          "AI_STEP_TITLE_1": "选择服务版本",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "91Merry加速订阅",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备，适合手机与电脑轻度使用；若经常看高清视频或多设备同时在线，建议考虑旗舰版的 300GB 与 5 台设备上限。",
+          "AI_FAQ_ANSWER_2": "订阅链接需在对应客户端中导入，不同设备使用的客户端不同，按照客户端帮助文档中的导入步骤操作即可完成线路配置。",
+          "AI_FAQ_ANSWER_3": "可以。在月份之间切换套餐通常按剩余周期折算，具体折算比例与生效时间以购买页面提示或客服说明为准。",
+          "AI_FAQ_ANSWER_4": "旗舰版提供 IPLC 专线节点，针对游戏延迟做了优化；普通节点池则适合网页浏览与视频播放，两者可按使用场景切换。",
+          "AI_FAQ_ANSWER_5": "团队版支持 20 台设备同时在线，并提供企业定制路由与专属客户经理，适合小团队统一管理多个终端。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版的主要区别是什么？",
+          "AI_FAQ_QUESTION_2": "订阅链接怎么导入客户端？",
+          "AI_FAQ_QUESTION_3": "可以中途更换套餐吗？",
+          "AI_FAQ_QUESTION_4": "IPLC 专线适合什么场景？",
+          "AI_FAQ_QUESTION_5": "团队版支持多少台设备？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--9kq250gwzi.com",
+    "host": "xn--9kq250gwzi.com"
+  },
+  "file_hashes": {
+    "index.html": "7f7f173d85e36963fefc18df694254c26f7b6cf64e97976ec09f7237689b0d50",
+    "sitemap.xml": "f38030e2c2528d289525107418ec2c36dda474726e956d4b5c84834d616db70d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "b2204a0f93f0e830b274d43b5844c2c6a0d4e4e89ff79dd14058076ba9f7cd75",
+    "robots.txt": "313996bf5190beb8149abe07e75715505f93f855f41b66572d584320028ec30d",
+    "33e4ac3afe5b5a0436a454a4a4dd1e71.txt": "99f670f4e136fae44a64dc2e0c7083b66f205b6f3c2b132681fa6843736cf6ca"
+  },
+  "revision": "6f802834a5aa60a314f4187acf5a178f91e03607e623f995566d8da4cb5ce178"
+}
